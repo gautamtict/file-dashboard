@@ -1,0 +1,31 @@
+{
+  "files": [
+    {
+      "id": 1760775849873,
+      "fileName": "Add a heading.jpg",
+      "fileType": "image",
+      "fileSize": 160202,
+      "fileUrl": "/files/sample.png",
+      "uploadedBy": "dwefwef",
+      "uploadedDate": "2025-10-18"
+    },
+    {
+      "id": 1760776896598,
+      "fileName": "Add a heading.jpg",
+      "fileType": "image",
+      "fileSize": 160202,
+      "fileUrl": "/files/sample.png",
+      "uploadedBy": "wefwefwe",
+      "uploadedDate": "2025-10-18"
+    },
+    {
+      "id": 1760776927365,
+      "fileName": "pic.jpeg",
+      "fileType": "image",
+      "fileSize": 89111,
+      "fileUrl": "/files/sample.png",
+      "uploadedBy": "Anonymous",
+      "uploadedDate": "2025-10-18"
+    }
+  ]
+}
